@@ -1,6 +1,7 @@
 import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router-dom'
 import Register from './Register'
 import Login from './Login'
+import Pets from './Pets'
 import './App.css'
 
 export default function App() {
@@ -14,7 +15,7 @@ export default function App() {
       <Routes>
         <Route path="/register" element={<Register />} />
         <Route path="/login" element={<Login />} />
-        <Route path="/dashboard" element={<p className="card single">You are signed in. Pet management comes next.</p>} />
+        <Route path="/dashboard" element={<Pets />} />
         <Route path="*" element={<Navigate to="/register" />} />
       </Routes>
       <footer>
