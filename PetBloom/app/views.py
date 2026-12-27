@@ -41,7 +41,7 @@ def service_list(request):
     services = Service.objects.filter(is_active=True)
     category = request.query_params.get("category")
     if category:
-        services = services.filter(category__iexact=category)
+                services = services.filter(category__name__iexact=category)
     return Response(ServiceSerializer(services, many=True).data)
 
 
