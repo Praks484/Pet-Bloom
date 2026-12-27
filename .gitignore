@@ -4,3 +4,10 @@ __pycache__/
 .env
 node_modules/
 db.sqlite3
+myenv/
+.env
+__pycache__/
+*.pyc
+node_modules/
+media/
+0001_initial_backup.py
